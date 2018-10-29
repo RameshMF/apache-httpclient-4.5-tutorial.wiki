@@ -459,7 +459,7 @@ ResponseHandler < String > responseHandler = response - > {
 String responseBody = httpclient.execute(httpDelete, responseHandler);
 ```
 
-## HTTP DELETE Request Method Example
+### HTTP DELETE Request Method Example
 Consider we have deployed Spring Boot CRUD Rest application - refer http://www.javaguides.net/2018/09/spring-boot-2-hibernate-5-mysql-crud-rest-api-tutorial.html article.
 
 In the following example, we are using http://localhost:8080/api/v1/users/5 Rest service to delete a user from a database with id 5. In this example, we are using Java 7 try-with-resources to automatically handle the closing of the ClosableHttpClient and we are also using Java 8 lambdas for the ResponseHandler.
@@ -517,4 +517,5 @@ Executing request DELETE http://localhost:8080/api/v1/users/5 HTTP/1.1
 {"deleted":true}
 ```
 
+Read more examples on 
 ## Apache HttpClient HTML FORM POST Request Example
