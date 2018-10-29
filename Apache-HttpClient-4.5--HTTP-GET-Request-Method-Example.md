@@ -123,7 +123,7 @@ Executing request GET http://httpbin.org/get HTTP/1.1
 ## More Examples
 Consider we have deployed Spring boot Restful CRUD APIs - http://www.javaguides.net/2018/09/spring-boot-2-hibernate-5-mysql-crud-rest-api-tutorial.html.
 
-Let's write an client to get JSON from below Rest services
+Let's write a client to get JSON from below Rest services
 * http://localhost:8080/api/v1/users
 * http://localhost:8080/api/v1/users/5 
 
