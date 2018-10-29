@@ -233,3 +233,4 @@ public class ClientMultipartFormPost {
 }
 ```
 
+Check out https://www.baeldung.com/httpclient-multipart-upload article to know more uploading a Byte Array, Text, Zip File, an Image File, and a Text Part.
