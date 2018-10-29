@@ -1,4 +1,4 @@
-In this quick article, we will discuss how to use Apache HttpClient to work with HTML forms.
+In this quick article, we will discuss how to use Apache HttpClient 4.5+ to work with HTML forms.
 
 ## HTML forms
 Many applications need to simulate the process of submitting an HTML form, for instance, in order to log in to a web application or submit input data. HttpClient provides the entity class UrlEncodedFormEntity to facilitate the process.
