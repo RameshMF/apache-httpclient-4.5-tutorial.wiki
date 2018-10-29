@@ -27,7 +27,7 @@ The HttpClients.createDefault() method creates CloseableHttpClient instance with
 ### Create basic POST request
 
 ```java
- HttpGet httpget = new HttpGet("http://httpbin.org/get");
+HttpPost httpPost = new HttpPost("http://localhost:8080/api/v1/users");
 ```
 ### Add headers to Post HTTP Request
 ```java
