@@ -1,10 +1,10 @@
-In this quick article, we will discuss step by step how to use Apache HttpClient 4.5 to make an Http DELETE request.The HTTP DELETE Request Method requests deletes the resource specified by the URI.
+In this quick article, we will discuss step by step how to use Apache HttpClient 4.5 to make an Http DELETE request.The HTTP DELETE Request Method requests delete the resource specified by the URI.
 
 HttpClient supports out of the box all HTTP methods defined in the HTTP/1.1 specification: GET, HEAD, POST, PUT, DELETE, TRACE, and OPTIONS. There is a specific class for each method type.: HttpGet, HttpHead, HttpPost, HttpPut, HttpDelete, HttpTrace, and HttpOptions.
 
 In this example, we will use HttpDelete class to handle DELETE HTTP method.
 
-## Using the Apache HttpClient
+## Using the Apache HttpClient - Maven dependencies
 The Apache HttpClient library allows handling HTTP requests. To use this library add a dependency to your Maven or Gradle build file. You find the latest version here: https://mvnrepository.com/artifact/org.apache.httpcomponents/httpclient
 
 We use maven to manage our dependencies and are using Apache HttpClient version 4.5. Add the following dependency to your project in order to make HTTP DELETE request method.
