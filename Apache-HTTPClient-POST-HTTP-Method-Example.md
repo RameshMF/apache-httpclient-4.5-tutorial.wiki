@@ -1,4 +1,4 @@
-In this quick article, we will discuss step by step how to use Apache HttpClient 4 to make an Http POST request. The HTTP POST request method requests that the server accepts the entity enclosed in the request as a new subordinate of the web resource identified by the URI.
+In this quick article, we will discuss step by step how to use Apache HttpClient 4.5 to make an Http POST request. The HTTP POST request method requests that the server accepts the entity enclosed in the request as a new subordinate of the web resource identified by the URI.
 
 HttpClient supports out of the box all HTTP methods defined in the HTTP/1.1 specification: GET, HEAD, POST, PUT, DELETE, TRACE, and OPTIONS. There is a specific class for each method type.: HttpGet, HttpHead, HttpPost, HttpPut, HttpDelete, HttpTrace, and HttpOptions.
 
@@ -63,7 +63,7 @@ ResponseHandler < String > responseHandler = response - > {
 ```
 ### Send basic POST request via execute() Method
 ```java
-String responseBody = httpclient.execute(httpget, responseHandler);
+String responseBody = httpclient.execute(httpPost, responseHandler);
 ```
 
 ## HttpClient HTTP POST Request Method Example
@@ -87,6 +87,7 @@ import org.apache.http.util.EntityUtils;
 
 /**
  * This example demonstrates the use of {@link HttpPost} request method.
+ * @author Ramesh Fadatare
  */
 public class HttpPostRequestMethodExample {
 
