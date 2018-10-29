@@ -1,6 +1,18 @@
 In this quick article, we will discuss step by step how to use Apache HttpClient 4.5 to make an Http GET request. The Http GET method represents a representation of the specified resource. This could be as simple as getting an HTML page, or Getting resources formatted in JSON, XML or etc. Requests using HTTP GET Request methods should be Idempotent, meaning: these should only retrieve data and should have no other effects.
 
-Let's create a step by step example of Apache HttpClient 4.5 to make an Http GET request.
+## Using the Apache HttpClient
+The Apache HttpClient library allows to handling HTTP requests. To use this library add a dependency to your Maven or Gradle build file. You find the latest version here: https://mvnrepository.com/artifact/org.apache.httpcomponents/httpclient
+
+I am using maven so the add this maven dependency to your pom.xml
+```xml
+<dependency>
+	<groupId>org.apache.httpcomponents</groupId>
+	<artifactId>httpclient</artifactId>
+	<version>4.5</version>
+</dependency>
+```
+## Development Steps
+Let's create a step by step example to make an Http GET request using HttpClient.
 
 ### Create instance of CloseableHttpClient using helper class HttpClients.
 ```java
@@ -44,7 +56,7 @@ int status = response.getStatusLine().getStatusCode();
 HttpEntity entity = response.getEntity();
 ```
 
-## Apache HttpClient 4.5+ HTTP GET Request Method Example
+## HttpClient HTTP GET Request Method Example
 In the following example we retrieve a resource from http://httpbin.org/get. This resources returns a JSON object which we’ll simply print to the console.  In this example, we are using Java 7 try-with-resources to automatically handle the closing of the ClosableHttpClient and we are also using Java 8 lambdas for the ResponseHandler.
 
 ```java
