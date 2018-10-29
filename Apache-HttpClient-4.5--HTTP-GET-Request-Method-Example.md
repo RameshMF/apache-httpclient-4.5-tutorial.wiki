@@ -1,9 +1,13 @@
 In this quick article, we will discuss step by step how to use Apache HttpClient 4.5 to make an Http GET request. The Http GET method represents a representation of the specified resource. This could be as simple as getting an HTML page, or Getting resources formatted in JSON, XML or etc. Requests using HTTP GET Request methods should be Idempotent, meaning: these should only retrieve data and should have no other effects.
 
+HttpClient supports out of the box all HTTP methods defined in the HTTP/1.1 specification: GET, HEAD, POST, PUT, DELETE, TRACE and OPTIONS. There is a specific class for each method type.: HttpGet, HttpHead, HttpPost, HttpPut, HttpDelete, HttpTrace, and HttpOptions.
+
+In this example, we will use HttpGet class to handle Get HTTP Method.
+
 ## Using the Apache HttpClient
 The Apache HttpClient library allows to handling HTTP requests. To use this library add a dependency to your Maven or Gradle build file. You find the latest version here: https://mvnrepository.com/artifact/org.apache.httpcomponents/httpclient
 
-I am using maven so the add this maven dependency to your pom.xml
+We use maven to manage our dependencies and are using Apache HttpClient version 4.5. Add the following dependency to your project in order to make HTTP POST request method.
 ```xml
 <dependency>
 	<groupId>org.apache.httpcomponents</groupId>
@@ -22,9 +26,7 @@ The HttpClients.createDefault() method creates CloseableHttpClient instance with
 
 
 ### Create basic GET request
-HttpClient supports out of the box all HTTP methods defined in the HTTP/1.1 specification: GET, HEAD, POST, PUT, DELETE, TRACE and OPTIONS. There is a specific class for each method type.: HttpGet, HttpHead, HttpPost, HttpPut, HttpDelete, HttpTrace, and HttpOptions.
 
-In this example, we will use HttpGet class.
 ```java
  HttpGet httpget = new HttpGet("http://httpbin.org/get");
 ```
@@ -57,7 +59,7 @@ HttpEntity entity = response.getEntity();
 ```
 
 ## HttpClient HTTP GET Request Method Example
-In the following example we retrieve a resource from http://httpbin.org/get. This resources returns a JSON object which we’ll simply print to the console.  In this example, we are using Java 7 try-with-resources to automatically handle the closing of the ClosableHttpClient and we are also using Java 8 lambdas for the ResponseHandler.
+In the following example, we retrieve a resource from http://httpbin.org/get. This resource returns a JSON object which we’ll simply print to the console.  In this example, we are using Java 7 try-with-resources to automatically handle the closing of the ClosableHttpClient and we are also using Java 8 lambdas for the ResponseHandler.
 
 ```java
 package com.javadevelopersguide.httpclient.examples;
